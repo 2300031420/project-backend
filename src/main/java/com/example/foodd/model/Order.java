@@ -14,6 +14,8 @@ public class Order {
     private String customerName;
     private String itemName;
     private int quantity;
+    private Long userId;
+    private boolean delivered = false;
 
     public Order() {
     }
@@ -55,6 +57,22 @@ public class Order {
 
     public void setQuantity(int quantity) {
         this.quantity = quantity;
+    }
+
+    public Long getUserId() {
+        return userId;
+    }
+
+    public void setUserId(Long userId) {
+        this.userId = userId;
+    }
+
+    public boolean isDelivered() {
+        return delivered;
+    }
+
+    public void setDelivered(boolean delivered) {
+        this.delivered = delivered;
     }
 }
 
